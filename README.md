@@ -64,7 +64,7 @@ The rulebook and the promo page live in the companion repository capitalpast/har
 
 ## Checked against the 13th edition
 
-The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types.
+The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. A further run with 500 sources (December 2026) led to version 1.1.14: italics for event names, module codes and terminal databases, title case for titles in citations, DOIs keep their own capitals, and several smaller templates.
 
 | Rule | Result |
 |---|---|
