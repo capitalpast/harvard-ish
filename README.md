@@ -9,6 +9,8 @@ A Claude skill that turns a pasted **file, online address, photo/screenshot or c
 
 It covers about 70 source types: books, ebooks, chapters, journal, newspaper and magazine articles, reports, theses, online pages, blogs, Wikipedia, datasets, maps, software, social media (X, Instagram, TikTok, Reddit, LinkedIn …), YouTube, films, TV, podcasts, music, images and artworks, graffiti, archive material, lectures, emails, interviews, UK and EU law, sacred texts, manga, leaflets, and generative AI. It also corrects entries in the retired "ARU Harvard" style or older editions.
 
+[Privacy](#privacy) · [Disclaimer](#disclaimer) · [License](#license)
+
 ## Getting started
 
 **Claude directory:** once listed, add Harvard-ish from the plugin directory in Claude.
