@@ -2,7 +2,7 @@
 
 *Independent project, not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university.*
 
-A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into a correct **Harvard reference in Cite Them Right style**, following the 13th edition (Pears and Shields, 2025), as required at **Anglia Ruskin University (ARU)** and other universities that use Cite Them Right:
+A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into a correct **Harvard reference in Cite Them Right style**, following the 13th edition (Pears and Shields, 2025), as used at universities that follow Cite Them Right:
 
 - **Reference list entry**, ready to paste
 - **In-text citation**, parenthetical and narrative

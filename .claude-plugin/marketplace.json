@@ -8,7 +8,7 @@
     {
       "name": "harvard-ish",
       "source": "./",
-      "description": "Harvard references in Cite Them Right style (13th edition, 2025), as used at Anglia Ruskin University: reference-list entry plus in-text citation for books, articles, social media, film, art, archives and AI output. Independent project, not affiliated with Bloomsbury Publishing or any university.",
+      "description": "Harvard references in Cite Them Right style (13th edition, 2025): reference-list entry plus in-text citation for books, articles, social media, film, art, archives and AI output. Independent project, not affiliated with Bloomsbury Publishing or any university.",
       "category": "productivity"
     }
   ]
