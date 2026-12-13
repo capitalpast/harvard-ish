@@ -120,10 +120,10 @@ Italics shown as `*…*`. ⚠ = format inferred (no CTR 13th example) – tell t
 | Statutory instrument | `*Title Year* (SI number/year). Available at: online address (Accessed: date).` Scotland: `(SSI year/number)`; Northern Ireland (Statutory Rules): `(SR year/number)`; Wales: the Welsh number follows: `(SI year/number, W. number)`. | *Harbour Dues (Amendment) Order 2023* (SI 441/2023). Available at: [online address] (Accessed: 20 November 2025). |
 | Inquiry / Command paper | `Author (Year) *Title* (HC/Cm number). Publisher.` | Halvorsen, T. (2003) *The Northfield harbour inquiry* (HC 5739). Northfield Stationery Office. |
 | Bill | `*Title of Bill* (Year). Parliament: House of Commons/Lords. Bill no. n. Available at: online address (Accessed: date).` | *Lighthouse Heritage Bill* (2023). Parliament: House of Commons. Bill no. 88. Available at: [online address] (Accessed: 3 November 2025). |
-| Hansard debate | `Speaker (Year) 'Subject', *Hansard: House of Commons debates*, Day Month, volume, c.column. Available at: online address (Accessed: date).` Written statements since 2014: `*UK Parliament: written questions, answers and statements*, Day Month, Statement UIN n.` | Okafor, R. (2017) 'Harbour fees', *Hansard: House of Commons debates*, 27 June, 712, c.388. Available at: [online address] (Accessed: 20 November 2025). |
+| Hansard debate | `Speaker (Year) 'Subject', *Hansard: House of Commons debates*, Day Month, volume, c.column. Available at: online address (Accessed: date).` Written ministerial statements before September 2014: `*Hansard: House of Commons written ministerial statements*, Day Month, nWS.` Written statements since 2014: `*UK Parliament: written questions, answers and statements*, Day Month, Statement UIN n.` | Okafor, R. (2017) 'Harbour fees', *Hansard: House of Commons debates*, 27 June, 712, c.388. Available at: [online address] (Accessed: 20 November 2025). |
 | Case with neutral citation, from 2002 | `'Case name' (Year) Court, case no. *Database*. Available at: online address (Accessed: date).` | 'Marr v. Northfield Harbour Board' (2019) United Kingdom Supreme Court, case 65. *BAILII*. Available at: [online address] (Accessed: 20 November 2025). |
 | Case in a law report, before 2002 | `'Case name' (Year) *Law report*, volume, pp. x–y.` | 'R v. Halvorsen' (1987) *Northfield Law Reports*, 3, pp. 64–71. |
-| EU directive or regulation | `'Type number and title' (Year) *Official Journal* series and issue, p. x.` | 'Council directive 2011/37/EU on harbour safety' (2011) *Official Journal* L214, p. 34. |
+| EU directive or regulation | `'Type number and title' (Year) *Official Journal* series and issue, p. x.` EU treaties and other EU legislation: title in italics, not in quotation marks: `*Title* (Year) *Official Journal* series issue, Day Month, pp. x–y.` Commission decisions are cited as cases: `'Case number – name' (Year) Commission decision. Eur-Lex. Available at: online address (Accessed: date).` | 'Council directive 2011/37/EU on harbour safety' (2011) *Official Journal* L214, p. 34. |
 | UN resolution / treaty | `Organisation (Year) *Title*. Resolution no. Available at: …` / `*Treaty title* (Year) Treaty no. *United Nations Treaty Series*, vol, pp. x–y.` | United Nations General Assembly (2001) *Protection of coastal heritage*. Resolution A/RES/56/231. Available at: [online address] (Accessed: 28 July 2025). |
 
 ### Online pages, data and digital
@@ -254,8 +254,12 @@ The book covers more source types than this skill lists. If a source fits none o
 | Product review | reviewer first; the review's own title in italics |
 | Learning support module | `'Item', *Skills module*. Available at: VLE address` |
 | Book chapter, conference paper in a repository | version in square brackets, e.g. `[Open access version]` |
-| Parliamentary paper (Commons or Lords) | `Parliament. House of Commons (Year) *Title*. (HC session number). Publisher.` |
-| Law Commission publication | `(Law Com No n, Cm n)` |
+| Parliamentary paper (Commons or Lords) | `Parliament. House of Commons (Year) *Title*. (HC session number). Publisher.`; Lords papers keep the number in its own brackets: `(HL session (n))` |
+| Parliament research briefing (Commons or Lords Library, POST) | `Author (Year) *Title*. (Series and number). Available at: …` – the series goes in round brackets |
+| Command paper, older series | keep the series abbreviation printed on it, e.g. `(Cmnd. n)` |
+| Law Commission publication | `(Law Com No n, Cm n)`; Scottish and Northern Ireland Law Commissions: their own numbers, e.g. `(Scot Law Com No n)`, `(NI Law Com No NILC n)` |
+| Legislation from outside the UK | the country's own numbering, then the country in roman type: `no. 27 (Singapore)` |
+| US legal material | Cite Them Right refers to *The Bluebook*; ask which style the module expects |
 | Case analysis by chambers or publisher | `Author (Year) 'Case name'. *Website or database*. Available at: …` |
 | European Court of Justice judgement, ICJ case | case name in quotation marks; ECLI number, or the ICJ case list in italics |
 | Request for Comments (RFC) | `*Title*. RFC n.` |
