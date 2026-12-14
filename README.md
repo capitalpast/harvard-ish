@@ -7,23 +7,15 @@ A Claude skill that turns a pasted **file, online address, photo/screenshot or c
 - **Reference list entry**, ready to paste
 - **In-text citation**, parenthetical and narrative
 
-It covers about 70 source types: books, ebooks, chapters, journal, newspaper and magazine articles, reports, theses, online pages, blogs, Wikipedia, datasets, maps, software, social media (X, Instagram, TikTok, Reddit, LinkedIn …), YouTube, films, TV, podcasts, music, images and artworks, graffiti, archive material, lectures, emails, interviews, UK and EU law, sacred texts, manga, leaflets, and generative AI. It also corrects entries in the retired "ARU Harvard" style or older editions.
-
-[Privacy](#privacy) · [Disclaimer](#disclaimer) · [License](#license)
+It covers about 70 source types: books, ebooks, chapters, journal, newspaper and magazine articles, reports, theses, online pages, blogs, Wikipedia, datasets, maps, software, social media (X, Instagram, TikTok, Reddit …), YouTube, films, TV, podcasts, music, images and artworks, graffiti, archive material, lectures, emails, interviews, UK and EU law, sacred texts, manga, leaflets, and generative AI. It also corrects entries in the retired "ARU Harvard" style or older editions.
 
 ## Getting started
 
 **Claude directory:** once listed, add Harvard-ish from the plugin directory in Claude.
 
-**Claude Code:** install it in one step (Claude Code 2.1.275 or later):
+**Claude Code:** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-```
-/plugin install harvard-ish --marketplace capitalpast/harvard-ish
-```
-
-On older versions, add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
-
-**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
+**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill in Claude's skill options, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
@@ -39,19 +31,17 @@ Several sources at once give you a sorted reference list. Claude replies with th
 
 Example output for a journal article:
 
-```
-Source type:     Journal article with DOI
-Reference list:  Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', Review of Maritime Economics, 47(4), pp. 297–312. Available at: [full DOI]
-In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019)
-```
+> **Source type:** Journal article with DOI
+> **Reference list:** Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', *Review of Maritime Economics*, 47(4), pp. 297–312. Available at: [full DOI]
+> **In text:** (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019)
 
-(An invented example source. In the reference list, *Review of Maritime Economics* is italic, and the DOI is written out in full.)
+(An invented example source. In a real reference the DOI is written out in full.)
 
 Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them.
 
 ## What the plugin does
 
-The plugin contains one skill (instructions for Claude) and no code, hooks or MCP servers. It sends nothing anywhere by itself. When you give it an online address, DOI or ISBN, Claude may open that page, the DOI resolver or a library catalogue with its normal web tools to complete the reference.
+The plugin contains one skill (instructions for Claude) and no program code or servers. It sends nothing anywhere by itself. When you give it an online address, DOI or ISBN, Claude may open that page, the DOI record or a library catalogue to complete the reference.
 
 ## Sources
 
@@ -60,7 +50,7 @@ The plugin contains one skill (instructions for Claude) and no code, hooks or MC
 3. Anglia Ruskin University Library – Harvard referencing (Cite Them Right), ARU Harvard vs Cite Them Right, Referencing AI
 4. The Open University – Quick guide to Harvard referencing (Cite Them Right)
 
-The rulebook and the promo page live in the companion repository capitalpast/harvard-ish-site on GitHub.
+The rulebook and the promo page live in the companion repository capitalpast/harvard-ish-site.
 
 ## Checked against the 13th edition
 
@@ -102,9 +92,9 @@ Templates marked ⚠ in the skill (for example comments on social media posts) h
 
 ## Privacy
 
-Harvard-ish is a skill: plain instructions for Claude, with no code, no server, no connectors, no hooks and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, the skill tells Claude to look it up with Claude's own web tools, as it would without the plugin: the page itself, the DOI resolver and the Crossref metadata service for DOIs, and a library catalogue such as Open Library for ISBNs. Only the online address, DOI or ISBN is sent in these lookups, and only when Claude's web tools are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use.
+Harvard-ish is a skill: plain instructions for Claude, with no program code, no server, no connectors and no tracking. It processes only the sources you give Claude in your conversation (text, files, online addresses, images), and only to build the reference you ask for. Those sources can contain personal data such as author names; the plugin reads them but does not store them, and the plugin's author receives nothing. When you give an online address, DOI or ISBN, Claude may look it up with its own search features, as it would without the plugin: the page itself, the DOI record, or a library catalogue for ISBNs. Only the online address, DOI or ISBN is sent in these lookups, and only when those features are available to you. The plugin sends nothing anywhere else. How your conversations are handled is governed by Anthropic's privacy policy for the Claude product you use.
 
-Questions: open an issue in this repository on GitHub.
+Questions: open an issue in this repository.
 
 ## Disclaimer
 

@@ -48,7 +48,7 @@ All examples in this skill are invented (persons, works, publishers, organisatio
 - Write `p. 5` or `pp. 233–251` with a space, en dash and full numbers. Use `article 3068` for an article number. Keep a quotation's locator in the citation, separate from the article or chapter page range.
 - Journal volume and issue run together, e.g. `51(4)`. Give other available issue information such as part, month or season where relevant.
 - **Online:** `Available at: [online address] (Accessed: 3 December 2026).` – day without leading zero, month in full, year; round brackets; colon after "Accessed". No `[online]`, no angle brackets around the address, no `[Accessed …]`. A very long address may be shortened if it still leads the reader to the page.
-- **DOI:** `Available at: [full DOI]` – the DOI written as a full https address on the DOI resolver (`https://doi.org/` in lower case; **keep the DOI's own capitals**, e.g. `…/JCH.2024.CR004417`), **no access date, no final full stop**. Prefer the DOI over any other online address. Exception: articles *in press* or *pre-proof* keep the access date after the DOI, because the version can still change.
+- **DOI:** `Available at: [full DOI]` – the DOI written as a full address on the DOI resolver, in lower case up to the identifier; **keep the DOI's own capitals**, e.g. `…/JCH.2024.CR004417`, **no access date, no final full stop**. Prefer the DOI over any other online address. Exception: articles *in press* or *pre-proof* keep the access date after the DOI, because the version can still change.
 - A versioned repository item follows the normal DOI rule.
 - Streaming: the service name may replace the online address: `Available at: Netflix (Accessed: 6 August 2024).`
 - Medium in square brackets where the template has it: `[Podcast]`, `[Photograph]`, `[Oil on canvas]`, `[Sculpture]`, `[Installation]`, `[Exhibition]`, `[X]`, `[Instagram]`, `[Facebook]`, `[TikTok]`, `[Reddit]`, `[Feature film]`, `[DVD]`, `[TV series]`, `[Computer program]`, `[Mobile app]`, `[Video game]`, `[Press release]`, `[Digital art]`, `[Infographic]`, `[Wordcloud]`, `[Image]`, `[Graffiti]`, `[Poster]`, `[Leaflet]`, `[Lecture]`, `[Recorded lecture]`.
@@ -164,7 +164,7 @@ Invert personal names (`Brandt, L.`). Preserve handles and brands exactly as dis
 
 | Type | Template | Example |
 |---|---|---|
-| Post: X, Threads, Facebook, Instagram, TikTok, Weibo, Tumblr, Bluesky | `Author (Year) 'Text or description of post' [Platform] Day Month. Available at: online address (Accessed: date).` – **no full stop after the platform**. ⚠ LinkedIn, Mastodon and other platforms the book does not show: same pattern, e.g. `[LinkedIn]`, marked as inferred. | Brandt, L. (2024) 'Three storms in one month – our sea wall has never looked this tired' [X] 9 December. Available at: [online address] (Accessed: 20 November 2025). |
+| Post: X, Threads, Facebook, Instagram, TikTok, Weibo, Tumblr, Bluesky | `Author (Year) 'Text or description of post' [Platform] Day Month. Available at: online address (Accessed: date).` – **no full stop after the platform**. ⚠ Mastodon and other platforms the book does not show: same pattern, e.g. `[Mastodon]`, marked as inferred. | Brandt, L. (2024) 'Three storms in one month – our sea wall has never looked this tired' [X] 9 December. Available at: [online address] (Accessed: 20 November 2025). |
 | Post in a community: Reddit, Discord | `Author (Year) 'Post', *Community or channel* [Platform] Day Month[, time]. Available at: online address (Accessed: date).` | Ines from Northfield (2024) 'Lanterns', *Lighthouse lovers # history* [Discord] 16 October, 17:00. Available at: [online address] (Accessed: 7 September 2025). |
 | Whole profile or page | `Author (Year last updated) *Page title* [Platform]. Available at: online address (Accessed: date).` Without a distinct author, start with `*Page title* (Year last updated) [Platform].` | *Northfield University* (2024) [Facebook]. Available at: [online address] (Accessed: 19 January 2025). |
 | Image or video viewed as a visual, e.g. on Instagram, Pinterest or TikTok | `Creator (Year) *Title or description* [Platform]. Available at: online address (Accessed: date).` | harbourstories (2021) *Fishing boats at dawn* [Instagram]. Available at: [online address] (Accessed: 24 July 2025). |
@@ -176,7 +176,7 @@ For films, cite the italic title and distribution year. Use title case for Engli
 
 | Type | Template | Example |
 |---|---|---|
-| YouTube / online video | `Uploader (Year) *Title*. Day Month. Available at: online address (Accessed: date).` | Harbour Light Museum (2024) *How a Fresnel lens works*. 16 July. Available at: [online address] (Accessed: 19 February 2025). – in-text (Harbour Light Museum, 2024, 07:25) |
+| YouTube / online video | `Channel or person who posted it (Year) *Title*. Day Month. Available at: online address (Accessed: date).` | Harbour Light Museum (2024) *How a Fresnel lens works*. 16 July. Available at: [online address] (Accessed: 19 February 2025). – in-text (Harbour Light Museum, 2024, 07:25) |
 | Online video without a posting date | Omit day and month and keep the year. | – |
 | Film at the cinema | `*Title* (Year) Directed by I. Surname. [Feature film]. Distributor.` | *The last keeper* (2023) Directed by L. Carr. [Feature film]. Northlight Pictures. |
 | Film (streaming) | `*Title* (Year) Directed by I. Surname. Available at: Service (Accessed: date).` | *Fog over Northfield* (2024) Directed by J. Ahlers. Available at: Netflix (Accessed: 3 November 2025). |
@@ -213,7 +213,7 @@ Cite what you saw, in the format you saw it, whether the original in a gallery, 
 | GIF sent to you | personal communication (see Teaching material, people, AI) | Ahlers, K. (2024) WhatsApp message to Ines Marr, 4 October. |
 | Word cloud / infographic | `Creator (Year) *Title* [Infographic] or [Wordcloud]. Available at: online address (Accessed: date).` | Brandt, L. (2024) *Rising seas and harbour towns: an infographic* [Infographic]. Available at: [online address] (Accessed: 7 September 2025). |
 | Stock image inside software, e.g. Microsoft 365, Canva | `*Short description* (Year or no date) [Provider stock image]. (Accessed: date).` Name the actual provider, e.g. `[Canva stock image]`. Omit the online address. | *Fishing boats in a calm bay* (no date) [Microsoft stock image]. (Accessed: 23 August 2025). |
-| Clip art from a website | `*Title* (Year or no date) [Clip art]. Available at: online address (Accessed: date).` | *Anchor and rope clip art #48213* (no date) [Clip art]. Available at: [online address] (Accessed: 11 March 2025). |
+| Clip art found online | `*Title* (Year or no date) [Clip art]. Available at: online address (Accessed: date).` | *Anchor and rope clip art #48213* (no date) [Clip art]. Available at: [online address] (Accessed: 11 March 2025). |
 | Medical image | from a database: `*Image title* (Year) [Medium]. Available at: …` / confidential, anonymised: `[Patient Y] (Year) *Title* [X-ray]. Place: Institution.` Anonymise and obtain permission from both patient and hospital. In text the anonymised name has no square brackets: `Patient C's X-ray (2025)` or `(Patient C, 2025)`. | [Patient C] (2025) *Right wrist, two views* [X-ray]. Northfield: Northfield General Hospital. |
 | Adapted image | `Creator (Year) *Title* [Image]. Available at: online address (Accessed: date).` plus a plain-text caption `Fig. n Description. Adapted from Creator (Year).` | Sato, K. (2024) *How a lighthouse lens bends light* [Image]. Available at: [online address] (Accessed: 28 July 2025). – caption Fig. 1 Lens diagram. Adapted from Sato (2024). |
 | Graffiti | `Artist or title (Year) *Description, with tag if any* [Graffiti]. Location (Viewed: date).` | Gullwing (2024) *Green wave* [Graffiti]. Dock Road underpass, Northfield (Viewed: 5 May 2025). |
@@ -279,7 +279,7 @@ Use the specific patterns below alongside the general rules. If no table covers 
 | Law Commission publication | `Law Commission (Year) *Title*. (Law Com No n, Cm n). Publisher.` – full stop after the title, then the numbers in brackets. Scottish and Northern Ireland Law Commissions: their own numbers, e.g. `(Scot Law Com No n)`, `(NI Law Com No NILC n)` |
 | Legislation from outside the UK | the country's own numbering, then the country in roman type: `no. 27 (Singapore)` |
 | US legal material | Cite Them Right refers to *The Bluebook*. Ask which style the module expects |
-| Case analysis by chambers or publisher | `Author (Year) 'Case name'. *Website or database*. Available at: …` |
+| Case analysis by chambers or publisher | `Author (Year) 'Case name'. *Online service or database*. Available at: …` |
 | European Court of Justice judgement, ICJ case | Quote the case name. Give the ECLI for an EU judgment or italicise the ICJ case list. |
 | Request for Comments (RFC) | `*Title*. RFC n.` |
 | Equation, graph | Cite the article or book where it appears. For graphs give the page and `graph` after the publisher, e.g. `… Pell & Sons, p. 47, graph.` |
@@ -314,18 +314,16 @@ When correcting a supplied entry, identify the work and edition first. Explain r
 
 Explain in the user’s language. Use English CTR labels and date forms in the reference. Keep original titles and names in their own language.
 
-```
-**Source type:** Journal article with DOI
+> **Source type:** Journal article with DOI
+>
+> **Reference list:**
+> Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', *Review of Maritime Economics*, 47(4), pp. 297–312. Available at: [full DOI]
+>
+> **In-text:** (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019) · with page: (Halvorsen and Brandt, 2019, p. 305)
+>
+> **Check:** – (or list of [MISSING]/[CHECK] items and ⚠ inferred format)
 
-**Reference list:**
-Halvorsen, T.R. and Brandt, L. (2019) 'Profiling coastal visitors', *Review of Maritime Economics*, 47(4), pp. 297–312. Available at: [full DOI]
-
-**In-text:** (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt (2019) · with page: (Halvorsen and Brandt, 2019, p. 305)
-
-**Check:** – (or list of [MISSING]/[CHECK] items and ⚠ inferred format)
-```
-
-- Use Markdown italics (`*…*`) outside code blocks. For plain text, identify which parts take italics.
+- Use Markdown italics (`*…*`). For plain text, identify which parts take italics.
 - For several sources at once, give each block, then a combined **Reference list** sorted alphabetically.
 - Don't guess. For incomplete data ask one short question or mark a draft. Use the no-author or no-date form for confirmed absences.
 - Authoritative source if in doubt: Cite Them Right Online (ARU login through the university library) or the 13th-edition book.
