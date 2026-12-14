@@ -281,7 +281,7 @@ Use the specific patterns below alongside the general rules. If no table covers 
 | Legislation from outside the UK | the country's own numbering, then the country in roman type: `no. 27 (Singapore)` |
 | US legal material | Cite Them Right refers to *The Bluebook*. Ask which style the module expects |
 | Case analysis by chambers or publisher | `Author (Year) 'Case name'. *Online service or database*. Available at: …` |
-| Judgment of the European Court of Justice or General Court | `'Case name' (Year) Case no. C-n/yy; ECLI:EU:C:yyyy:n. *Report title*, section, page.` Write `v` without a full stop as in the EU case name. If read online without a report reference, end with `Available at: online address (Accessed: date).` |
+| Judgment of the European Court of Justice or General Court | `'Case name' (Year) Case no. C-n/yy; [ECLI as printed]. *Report title*, section, page.` Write `v` without a full stop as in the EU case name. If read online without a report reference, end with `Available at: online address (Accessed: date).` |
 | International Court of Justice case | `'Case name' (Year) *International Court of Justice cases*. Judgement of Day Month. Available at: online address (Accessed: date).` – the series name exactly so, in italics; omit the judgment date if none is cited |
 | Request for Comments (RFC) | `*Title*. RFC n.` |
 | Equation, graph | Cite the article or book where it appears. For graphs give the page and `graph` after the publisher, e.g. `… Pell & Sons, p. 47, graph.` |
