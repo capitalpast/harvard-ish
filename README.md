@@ -15,7 +15,7 @@ It covers about 70 source types: books, ebooks, chapters, journal, newspaper and
 
 **Claude Code:** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill in Claude's skill options, or paste the contents of `SKILL.md` into a Claude project's instructions.
+**Claude app without the directory:** add the folder `skills/cite/` as a skill in Claude's skill options, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
