@@ -2,7 +2,7 @@
 
 *Independent project, not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University or any other university.*
 
-A Claude skill that drafts **Harvard references in Cite Them Right style** from a file, URL, photo, screenshot or pasted text. It follows the 13th edition (Pears and Shields, 2025) and supplies both forms of the reference.
+A Claude skill that turns a pasted **file, online address, photo/screenshot or copied text** into a correct **Harvard reference in Cite Them Right style**, following the 13th edition (Pears and Shields, 2025), as used at universities that follow Cite Them Right:
 
 - **Reference list entry**, ready to paste
 - **In-text citation**, parenthetical and narrative
@@ -23,7 +23,7 @@ It covers about 70 source types: books, ebooks, chapters, journal, newspaper and
 
 On older versions, add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-**Local versions.** To try this checkout in Claude Code, run `claude --plugin-dir ./harvard-ish` from the directory above the repository. This loads the local plugin for that session. For Claude's custom skill upload, zip the `cite/` folder under `skills/` with `cite/SKILL.md` inside. The standalone skill also works as project instructions.
+**Claude (claude.ai / desktop app) without the directory:** add the folder `skills/cite/` as a skill under *Settings → Skills*, or paste the contents of `SKILL.md` into a Claude project's instructions.
 
 ## Usage
 
@@ -47,7 +47,7 @@ In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt
 
 (An invented example source. In the reference list, *Review of Maritime Economics* is italic, and the DOI is written out in full.)
 
-Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them. For sources read online without a DOI, the access date defaults to today.
+Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them.
 
 ## What the plugin does
 
@@ -64,23 +64,15 @@ The rulebook and the promo page live in the companion repository capitalpast/har
 
 ## Checked against the 13th edition
 
-The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. A further run with 500 sources (December 2026) led to version 1.1.14: italics for event names, module codes and terminal databases, title case for titles in citations, DOIs keep their own capitals, and several smaller templates.
-
-Version **1.1.15** incorporated a further review against the Harvard section of the 13th edition; version **1.1.16** keeps its rule fixes but restores the default access date (today), the full disclaimer and the list of medium labels. A model test with 500 new sources (December 2026) led to version **1.1.17**: clearer forms for Commons papers, Law Commission reports, EU treaties, certificates, box sets, TV series numbering, sections of Acts, anonymised names in citations and unsigned newspaper articles in the same year. It clarifies access dates, name particles, multi-volume works, UK and EU legislation, datasets and lecture formatting. The skill contains 134 detailed template rows and 33 shorter patterns. Sample coverage varies by source type.
-
-The distinction between titles in a reference list and in the text matters for both parenthetical and narrative citations. For example, an unsigned book can begin `*Lighthouses of the north coast* (2025)` in the list and appear as `(*Lighthouses of the North Coast*, 2025)` or `*Lighthouses of the North Coast* (2025)` in the text.
+The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. A further run with 500 sources (December 2026) led to version 1.1.14: italics for event names, module codes and terminal databases, title case for titles in citations, DOIs keep their own capitals, and several smaller templates. Versions 1.1.15 to 1.1.17 followed a review of every rule and a second run with 500 sources: the access date still defaults to today, and there are new or corrected templates for Commons papers, Law Commission reports, EU treaties, certificates, box sets, TV episode numbering, sections of Acts, anonymised names and year letters. Version 1.1.18 only changes wording in the instructions.
 
 | Rule | Result |
 |---|---|
-| Place of publication | Omit by default. Keep significant places, including for early printed works. |
-| English titles in the list | `*Reading the coastline: a field guide*` and `*Reading the coastline: North Sea ports*`. A colon or dash alone does not require a capital. Preserve names, periodical title case and original-language book titles. |
-| Four or more authors or editors | `Moriyama, A. *et al.*` and `(Moriyama *et al.*, 2020)`. For editors use `(eds)` in the list. |
-| Multi-volume works | `*Title* (3 vols).` or `*Title*. 2nd edn. (3 vols).` |
-| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).` Access date defaults to today. |
-| DOI | Keep the capitals of the DOI identifier and use the lower-case resolver `https://doi.org/`. Omit the final full stop and access date. Keep the date for in-press articles and pre-proofs. |
-| UK Acts and EU regulations | `(*Coastal Protection Act 2022*)` and `('Regulation (EU) 2018/742', 2018)` |
-| Data | Use `'Research data title'.` for credited research datasets and `*Map data title* [Dataset].` for cartographic datafiles. |
-| Recorded lectures | `'*Building sea walls*' [Recorded lecture]. *CIV2310: BEng Civil Engineering*.` |
+| Place of publication omitted | `Brightwater Books.`, not `London: Brightwater Books.`; kept only for early printed books without a publisher |
+| Titles of works in sentence case | `*Reading the coastline: a field guide*`; journals and newspapers keep title case |
+| 4 or more authors | `Moriyama, A. et al.` and `(Moriyama et al., 2020)`, *et al.* in italics |
+| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).`, no `[online]`, no angle brackets |
+| DOI | the full DOI address, no access date, no final full stop; articles in press keep the access date |
 | Newspaper article with no author | the newspaper comes first: `*The Northfield Courier* (2024a) 'Title', 1 June, p. 7.` |
 | Paragraph and timestamp locators | `(Brandt, 2018, para. 4)`, `(Harbour Light Museum, 2024, 07:25)` |
 | Streaming services | `Available at: Netflix (Accessed: …)` instead of an online address |
