@@ -47,7 +47,7 @@ In text:         (Halvorsen and Brandt, 2019) · narrative: Halvorsen and Brandt
 
 (An invented example source. In the reference list, *Review of Maritime Economics* is italic, and the DOI is written out in full.)
 
-For incomplete records the skill asks for more information or marks a draft with placeholders such as `[MISSING: access date]` or `[CHECK: author]`. Resolve these before submission. Give the date you actually accessed the source. A missing byline in a cropped image needs checking, while a confirmed authorless work can be cited by title.
+Missing details are never invented: the skill inserts visible placeholders such as `[MISSING: page]` or `[CHECK: date]` and asks for them. For sources read online without a DOI, the access date defaults to today.
 
 ## What the plugin does
 
@@ -66,9 +66,9 @@ The rulebook and the promo page live in the companion repository capitalpast/har
 
 The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. A further run with 500 sources (December 2026) led to version 1.1.14: italics for event names, module codes and terminal databases, title case for titles in citations, DOIs keep their own capitals, and several smaller templates.
 
-Version **1.1.15** incorporates a further review against the Harvard section of the 13th edition. It clarifies access dates, name particles, multi-volume works, UK and EU legislation, datasets and lecture formatting. The skill contains 134 detailed template rows and 33 shorter patterns. Sample coverage varies by source type.
+Version **1.1.15** incorporated a further review against the Harvard section of the 13th edition; version **1.1.16** keeps its rule fixes but restores the default access date (today), the full disclaimer and the list of medium labels. It clarifies access dates, name particles, multi-volume works, UK and EU legislation, datasets and lecture formatting. The skill contains 134 detailed template rows and 33 shorter patterns. Sample coverage varies by source type.
 
-The distinction between titles in a reference list and in the text matters for both parenthetical and narrative citations. For example, an unsigned book can begin `*Lighthouses of the north coast* (2025)` in the list and appear as `(*Lighthouses of the North Coast*, 2025)` or `*Lighthouses of the North Coast* (2025)` in the text (pp. 34, 43, 266).
+The distinction between titles in a reference list and in the text matters for both parenthetical and narrative citations. For example, an unsigned book can begin `*Lighthouses of the north coast* (2025)` in the list and appear as `(*Lighthouses of the North Coast*, 2025)` or `*Lighthouses of the North Coast* (2025)` in the text.
 
 | Rule | Result |
 |---|---|
@@ -76,7 +76,7 @@ The distinction between titles in a reference list and in the text matters for b
 | English titles in the list | `*Reading the coastline: a field guide*` and `*Reading the coastline: North Sea ports*`. A colon or dash alone does not require a capital. Preserve names, periodical title case and original-language book titles. |
 | Four or more authors or editors | `Moriyama, A. *et al.*` and `(Moriyama *et al.*, 2020)`. For editors use `(eds)` in the list. |
 | Multi-volume works | `*Title* (3 vols).` or `*Title*. 2nd edn. (3 vols).` |
-| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).` Use the actual access date. |
+| Sources read online | `Available at: [online address] (Accessed: 3 December 2026).` Access date defaults to today. |
 | DOI | Keep the capitals of the DOI identifier and use the lower-case resolver `https://doi.org/`. Omit the final full stop and access date. Keep the date for in-press articles and pre-proofs. |
 | UK Acts and EU regulations | `(*Coastal Protection Act 2022*)` and `('Regulation (EU) 2018/742', 2018)` |
 | Data | Use `'Research data title'.` for credited research datasets and `*Map data title* [Dataset].` for cartographic datafiles. |

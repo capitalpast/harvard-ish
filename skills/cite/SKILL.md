@@ -5,9 +5,11 @@ description: "Turns any pasted file, online source, photo, screenshot or copied 
 
 # Harvard referencing – Cite Them Right (13th edn, 2025) as used at Anglia Ruskin University
 
-*Harvard-ish is an independent project. It has no affiliation with the publisher, the authors or any university. The examples are fictitious. For authoritative guidance consult Cite Them Right Online or the book.*
+*Independent project, not affiliated with or endorsed by Bloomsbury Publishing, the authors of Cite Them Right, Harvard University, Anglia Ruskin University or any other university. The rules are summarised in our own words; all example references are invented. For authoritative guidance, consult Cite Them Right Online or the book.*
 
-Use **Cite Them Right (CTR) Harvard**, 13th edition (Pears and Shields, 2025). Convert retired ARU Harvard entries to this style. Keep any explicit course or publisher requirements separate and explain departures from the default.
+Anglia Ruskin University (ARU) uses **Cite Them Right (CTR) Harvard**, 13th edition (Pears and Shields, Bloomsbury, 2025; Cite Them Right Online updated to the 13th edition on 31 July 2025). ARU has no house rules of its own; the old "ARU Harvard" style was retired in September 2022. Never produce the legacy style.
+
+All examples in this skill are invented (persons, works, publishers, organisations, DOIs and online addresses); they show the patterns, not real sources. In the examples, `[online address]` and `[full DOI]` stand for the real address; always output the actual one.
 
 ## Workflow
 
@@ -16,7 +18,7 @@ Use **Cite Them Right (CTR) Harvard**, 13th edition (Pears and Shields, 2025). C
    - For files and photos, inspect the title page, imprint, headers and first article page. Check metadata against the visible text. A cover alone may lack the edition, year or publisher. For pasted text, extract the details given. Ask for the source of an unattributed quotation.
 2. **Choose the source type** before formatting. Use its specific row, including exceptions to the defaults below. A PDF may be an article, book, thesis, report or other work. Cite a paginated, print-like ebook as a printed book.
 3. **Resolve gaps.** Never invent metadata or a locator. Distinguish a confirmed absence from a cropped field, duplicate name or ambiguous attribution. Ask for the missing evidence or label a draft with `[MISSING: …]` or `[CHECK: …]`. Explain these editorial markers under **Check** and resolve them before submission. The example placeholders `[online address]` and `[full DOI]` stand for actual links.
-4. **Check the three outputs together.** Match contributor or title, year and suffix across the entry and both citations. Apply the right title case for each position. Use the actual date of access, download or viewing when required. Use today’s date only when the source was consulted today. If unknown, ask or mark `[MISSING: access date]`. A metadata lookup alone does not establish when the user consulted the work.
+4. **Check the three outputs together.** Match contributor or title, year and suffix across the entry and both citations. Apply the right title case for each position. Default access date = today's date for any source read online without a DOI.
 
 ## Global rules
 
@@ -24,7 +26,7 @@ Use **Cite Them Right (CTR) Harvard**, 13th edition (Pears and Shields, 2025). C
 - Give one alphabetical **Reference list** of works cited. Sort by first author or editor, otherwise by title or, as a last resort, URL. For the same first author, put solo works before joint works, then sort by the next surname(s). For identical authorship, sort by year, earliest first. For the same year assign `2024a`, `2024b` in order of first citation and use those suffixes throughout.
 - Use `Surname, I.I.` with no spaces between initials. Preserve hyphens in given names, e.g. `Lena-Marie Brandt` becomes `Brandt, L.-M.`. Join two or three names with `and`, e.g. `Okafor, R. and Marr, I.J.` or `Moriyama, A., Brandt, L. and Okafor, R.`.
 - **Four or more authors or editors** default to the first person and italic `*et al.*` in the list and both citations. Keep the editor label in the list, e.g. `Brandt, L. *et al.* (eds) (2024)`. If the institution or publisher requires all names, follow its instructions consistently.
-- Omit honorifics. Use the person's preferred name, preserving accents, compound surnames and established styling. Check ambiguous family names against the publication or a catalogue. Avoid a universal rule for particles (pp. 35–38, 47).
+- Omit honorifics. Use the person's preferred name, preserving accents, compound surnames and established styling. Check ambiguous family names against the publication or a catalogue. Avoid a universal rule for particles.
   - Keep both parts of Spanish surnames such as `Ortega Llamas, P.`. Check the order shown in the source. Indian and Thai names often have given names first, while Chinese, Japanese and Vietnamese names often have family names first. Check catalogue usage for Malay names and any uncertain case.
   - French lower-case `de` as in `Rochefort, Y. de` gives `(Rochefort, 1971)`. Keep established forms such as `Van Brink, H.`, `van der Linde, M.` or `von Ahlen, K.` with the particle in both citations, e.g. `(von Ahlen, 2019)`.
   - In Portuguese usage lead with the family name used for filing, usually the final paternal surname. Retain a compound family name. Put particles such as `de` or `dos` after the initials, e.g. `Reis, R.M. dos`. In text retain the author's stated family name, e.g. `(dos Reis, 2015)` if credited under `dos Reis`.
@@ -34,20 +36,21 @@ Use **Cite Them Right (CTR) Harvard**, 13th edition (Pears and Shields, 2025). C
 - Omit an ordinary first edition. Use `5th edn.`, `Rev. edn.` or `4th rev. edn.` as applicable. Mark a single editor `(ed.)` and multiple editors `(eds)`.
 - Use italics for whole works such as books, journals, films and reports, and single quotation marks for parts such as articles, chapters and tracks. Use the medium and punctuation in the relevant template.
 
-**Titles by position** (pp. 34, 42–47, 51, 104–105, 266)
+**Titles by position**
 - In the reference list, use **sentence case** for English titles of works and parts. Capitalise the first word of each sentence. A colon or dash alone does **not** start a new sentence. Lowercase ordinary continuations, e.g. `*Reading the coastline: a field guide*` and `'Harbour surveys—a new approach'`. Apply this separately to a chapter and its containing book.
 - Preserve proper nouns, acronyms, brands and technical identifiers throughout, e.g. `*Reading the coastline: North Sea ports*`. Preserve software styling such as `TideTrack` as documented in the source. Avoid guessing a different spelling from the product name. Respect the official capitalisation of technical standards. Preserve quoted post text.
 - Journal, magazine and newspaper names take **title case** in the list. Capitalise content words, including after a colon, and retain lower-case linking words within the name, e.g. `*Coastal Research: Journal of Marine Studies*`. Preserve accents and established styling across languages.
 - Copy non-English book titles as printed, including subtitle capitals, e.g. `*Am Meer: Die Sprache der Leuchttürme*`. Respect original-language conventions for other non-English works.
-- For non-Roman scripts provide the original or verified transliteration plus a translation when available (p. 38). Apply English sentence case independently inside the brackets, including any subtitle. Italicise both the transliterated book title and its translation, e.g. `*Morskie maiaki [Sea lighthouses: a history]*`. Ask if only a translated label is supplied.
+- For non-Roman scripts provide the original or verified transliteration plus a translation when available. Apply English sentence case independently inside the brackets, including any subtitle. Italicise both the transliterated book title and its translation, e.g. `*Morskie maiaki [Sea lighthouses: a history]*`. Ask if only a translated label is supplied.
 - In the text, including **both** citation forms, use **title case** for English work titles. Capitalise the first word and principal words, e.g. `(*Lighthouses of the North Coast*, 2025)` and `*Lighthouses of the North Coast* (2025)`. Keep quoted part titles as in the list. Follow source-specific forms for legal material and manuscripts.
 
 **Publication and access details**
 - Write `p. 5` or `pp. 233–251` with a space, en dash and full numbers. Use `article 3068` for an article number. Keep a quotation's locator in the citation, separate from the article or chapter page range.
 - Journal volume and issue run together, e.g. `51(4)`. Give other available issue information such as part, month or season where relevant.
 - Where online details are required, use `Available at: [online address] (Accessed: 3 December 2026).` Give day without a leading zero, month in full and year. Omit `[online]` and angle brackets. Shorten a URL only if the result still leads to the source.
-- **DOI** takes priority over a URL where online details apply. Use `Available at: https://doi.org/…` with the resolver in lower case. Preserve the identifier’s own capitals, e.g. `…/JCH.2024.CR004417` (see the examples on pp. 53, 67). Omit the access date and final full stop. A changing advance journal article (in press or pre-proof) needs its access date even with a DOI. A versioned repository item follows the normal DOI rule.
+- **DOI** takes priority over a URL where online details apply. Use `Available at: https://doi.org/…` with the resolver in lower case. Preserve the identifier’s own capitals, e.g. `…/JCH.2024.CR004417`. Omit the access date and final full stop. A changing advance journal article (in press or pre-proof) needs its access date even with a DOI. A versioned repository item follows the normal DOI rule.
 - A streaming service may replace the URL, e.g. `Available at: Netflix (Accessed: 6 August 2024).`
+- Medium in square brackets where the template has it: `[Podcast]`, `[Photograph]`, `[Oil on canvas]`, `[Sculpture]`, `[Installation]`, `[Exhibition]`, `[X]`, `[Instagram]`, `[Facebook]`, `[TikTok]`, `[Reddit]`, `[Feature film]`, `[DVD]`, `[TV series]`, `[Computer program]`, `[Mobile app]`, `[Video game]`, `[Press release]`, `[Digital art]`, `[Infographic]`, `[Wordcloud]`, `[Image]`, `[Graffiti]`, `[Poster]`, `[Leaflet]`, `[Lecture]`, `[Recorded lecture]`.
 - End entries with a full stop except after a final DOI or existing terminal punctuation such as `?` or `!`.
 
 **In-text citations**
