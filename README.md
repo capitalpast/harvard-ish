@@ -11,17 +11,17 @@ It covers about 70 source types: books, ebooks, chapters, journal, newspaper and
 
 ## Getting started
 
-**Claude directory:** once listed, add Harvard-ish from the plugin directory in Claude.
+In the Claude plugin directory, search for **Harvard-ish** and add it to Claude.
 
 **Claude Code:** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-**Claude app without the directory:** add the folder `skills/cite/` as a skill in Claude's skill options, or paste the contents of `SKILL.md` into a Claude project's instructions.
+To use the skill on its own, upload a ZIP containing the `cite` folder from `skills/` in Claude's skill options. You can also copy the instructions from the Markdown file in that folder into a Claude project.
 
 ## Usage
 
 Give Claude a source, for example:
 
-- "Harvard reference please: DOI 10.5555/rme.2019.0254"
+- a journal article's DOI and the page number of a quotation
 - a photo of a book's title page plus "page 12"
 - a PDF file
 - the online address of a TikTok video, or a YouTube video with a timestamp
@@ -50,11 +50,11 @@ The plugin contains one skill (instructions for Claude) and no program code or s
 3. Anglia Ruskin University Library – Harvard referencing (Cite Them Right), ARU Harvard vs Cite Them Right, Referencing AI
 4. The Open University – Quick guide to Harvard referencing (Cite Them Right)
 
-The rulebook and the promo page live in the companion repository capitalpast/harvard-ish-site.
+The companion repository `capitalpast/harvard-ish-site` contains the rulebook and project page.
 
 ## Checked against the 13th edition
 
-The skill was tested with 111 sources against the printed 13th edition (December 2026). Version 1.1.1 adds templates for the source types that were still missing, and a short list for rarer types. A further run with 500 sources (December 2026) led to version 1.1.14: italics for event names, module codes and terminal databases, title case for titles in citations, DOIs keep their own capitals, and several smaller templates.
+In December 2026, we checked 111 sources against the printed 13th edition and added templates for less common sources. A separate test with 500 sources led to changes in the use of italics for event names, module codes and terminal databases, title case in citations and the treatment of capital letters in DOIs.
 
 | Rule | Result |
 |---|---|
@@ -82,12 +82,12 @@ Templates marked ⚠ in the skill (for example comments on social media posts) h
 ## Repository layout
 
 - The plugin manifest (name, version, author, icon) and the marketplace catalog, in the hidden plugin folder at the repository root. This repository is also its own marketplace.
-- `skills/cite/SKILL.md`: the skill (rules, templates, workflow).
+- The `skills/cite/` folder holds the rules, templates and workflow.
 
 ## Releasing a new version
 
 1. Change the skill.
-2. Increase the version number in the plugin manifest (e.g., `1.0.0` → `1.1.0`). Without a new version number, users don't receive the update.
+2. Increase the version number in the plugin manifest so users receive the update.
 3. Validate the plugin and merge into `main`.
 
 ## Privacy
