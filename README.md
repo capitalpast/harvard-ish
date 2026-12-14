@@ -13,9 +13,9 @@ It covers about 70 source types: books, ebooks, chapters, journal, newspaper and
 
 In the Claude plugin directory, search for **Harvard-ish** and add it to Claude.
 
-**Claude Code:** add this repository, `capitalpast/harvard-ish`, as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
+**Claude Code:** add this repository as a plugin marketplace and choose the plugin `harvard-ish` from it, as described in Claude Code's plugin documentation. The skill is then available as `/harvard-ish:cite` and is also used automatically whenever you ask Claude for a Harvard reference. Updates arrive through the marketplace.
 
-To use the skill on its own, upload a ZIP containing the `cite` folder from `skills/` in Claude's skill options. You can also copy the instructions from the Markdown file in that folder into a Claude project.
+To use the skill on its own, add the `cite` folder from `skills/` as a skill in Claude's skill options. You can also copy the instructions from the Markdown file in that folder into a Claude project.
 
 ## Usage
 
@@ -50,7 +50,7 @@ The plugin contains one skill (instructions for Claude) and no program code or s
 3. Anglia Ruskin University Library – Harvard referencing (Cite Them Right), ARU Harvard vs Cite Them Right, Referencing AI
 4. The Open University – Quick guide to Harvard referencing (Cite Them Right)
 
-The companion repository `capitalpast/harvard-ish-site` contains the rulebook and project page.
+A companion repository by the same author contains the rulebook and project page.
 
 ## Checked against the 13th edition
 
